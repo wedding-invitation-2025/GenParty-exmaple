@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Secret | Gender Reveal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sparkles"></div>
+  <div id="confetti"></div>
+
+  <section class="cover" id="cover">
+    <div class="cover-card">
+      <div class="wax-seal">?</div>
+      <p class="small-title">A beautiful little secret</p>
+      <h1>Something<br><em>sweet</em> is coming.</h1>
+      <p class="cover-text">A new chapter is about to begin.</p>
+
+      <button id="openButton" class="main-button">
+        Open the invitation <span>→</span>
+      </button>
+    </div>
+  </section>
+
+  <main id="website" hidden>
+    <header class="hero">
+      <nav>
+        <a href="#top" class="logo">OUR LITTLE <span>♡</span> SECRET</a>
+        <a href="#rsvp" class="nav-link">RSVP</a>
+      </nav>
+
+      <div class="hero-content" id="top">
+        <p class="eyebrow">You are warmly invited</p>
+        <h2>A tiny wonder,<br>a <em>big surprise.</em></h2>
+        <p>
+          Join us as we celebrate the little person
+          who has already changed our whole world.
+        </p>
+        <a href="#details" class="discover">Discover the details ↓</a>
+      </div>
+
+      <div class="cloud cloud-one"></div>
+      <div class="cloud cloud-two"></div>
+      <div class="ribbon ribbon-pink"></div>
+      <div class="ribbon ribbon-blue"></div>
+    </header>
+
+    <section class="details section reveal" id="details">
+      <p class="eyebrow">Mark your calendar</p>
+      <h2>Let’s make a<br><em>beautiful memory.</em></h2>
+
+      <div class="info-grid">
+        <article>
+          <span>DATE</span>
+          <strong>Sunday<br>13 December, 2026</strong>
+        </article>
+
+        <article>
+          <span>TIME</span>
+          <strong>3:00 PM<br>Until sunset</strong>
+        </article>
+
+        <article>
+          <span>PLACE</span>
+          <strong>Bloom Garden<br>25 Willow Street</strong>
+        </article>
+      </div>
+
+      <div class="buttons">
+        <a class="button colored" target="_blank" rel="noopener"
+          href="https://maps.google.com/?q=25+Willow+Street">
+          Find the venue ↗
+        </a>
+
+        <button class="button light" id="calendarButton">
+          Add to calendar +
+        </button>
+      </div>
+    </section>
+
+    <section class="countdown-section reveal">
+      <p class="eyebrow">The secret will be revealed in</p>
+
+      <div class="countdown">
+        <div><b id="days">00</b><span>days</span></div>
+        <i>·</i>
+        <div><b id="hours">00</b><span>hours</span></div>
+        <i>·</i>
+        <div><b id="minutes">00</b><span>mins</span></div>
+        <i>·</i>
+        <div><b id="seconds">00</b><span>secs</span></div>
+      </div>
+    </section>
+
+    <section class="moment section reveal">
+      <div class="moment-copy">
+        <p class="eyebrow">A moment for everyone</p>
+        <h2>Choose your<br><em>little prediction.</em></h2>
+        <p>
+          No matter which team you choose,
+          the real answer stays safely hidden until the day.
+        </p>
+      </div>
+
+      <div class="prediction-box">
+        <div class="secret-icon">✦</div>
+        <button class="team team-pink" data-message="Team Blossom is ready! ♡">
+          Team Blossom
+        </button>
+        <button class="team team-blue" data-message="Team Sky is ready! ✦">
+          Team Sky
+        </button>
+        <p id="predictionMessage"></p>
+      </div>
+    </section>
+
+    <section class="schedule section reveal">
+      <p class="eyebrow">An afternoon together</p>
+
+      <div class="schedule-list">
+        <article>
+          <b>03:00</b>
+          <div><strong>Welcome</strong><span>Drinks, photos and little treats</span></div>
+        </article>
+
+        <article>
+          <b>04:00</b>
+          <div><strong>Games & wishes</strong><span>Leave a loving note for baby</span></div>
+        </article>
+
+        <article>
+          <b>05:00</b>
+          <div><strong>The reveal</strong><span>The secret finally comes out</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="rsvp section reveal" id="rsvp">
+      <p class="eyebrow">Will you join us?</p>
+      <h2>We would love<br>to have <em>you there.</em></h2>
+      <p>Please RSVP by 1 December.</p>
+
+      <div class="buttons center">
+        <a class="button colored"
+          href="mailto:hello@example.com?subject=Gender%20Reveal%20RSVP&body=We%20will%20be%20there!">
+          We’ll be there ♡
+        </a>
+
+        <a class="button light"
+          href="mailto:hello@example.com?subject=Gender%20Reveal%20Question">
+          Ask a question
+        </a>
+      </div>
+    </section>
+
+    <footer>Made with love for a very little miracle <span>♡</span></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
